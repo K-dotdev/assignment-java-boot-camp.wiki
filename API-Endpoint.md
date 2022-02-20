@@ -1,5 +1,5 @@
 # Member
-## Sign in
+## Sign up
 
 **Endpoint:** 
 
@@ -26,7 +26,7 @@ Response
 ```
 
 
-## Sign up 
+## Sign in 
 
 
 # Product
