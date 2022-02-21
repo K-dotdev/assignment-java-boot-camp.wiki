@@ -5,10 +5,16 @@
 
 * **POST** `/register`
 
+### Request Body
 ```json
-{ 
-    "firstname": "Example",
-    "lastname": "Example",
+{
+  "email": "user@example.com",
+  "name": "Mr. Example Like",
+  "address": "123 Soi Test 12 Test Road Bangrak",
+  "postalCode": "10190",
+  "distinct": "Bangrak",
+  "province_id": "1",
+  "mobile": "811234567"
 }
 ```
 
@@ -17,14 +23,20 @@
 | firstname|String|required|First name|Lisa|
 | lastname|String|required|Last name|Blackpink|
 
-Response
+### Response Valid
 ```json
 { 
     "status": 200,
     "message": "Register Success",
 }
 ```
-
+### Response Invalid
+```json
+{ 
+    "status": 500,
+    "message": "Can't register user",
+}
+```
 
 ## Sign in 
 
