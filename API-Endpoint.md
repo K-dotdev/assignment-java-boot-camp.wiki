@@ -39,18 +39,143 @@
 ```
 
 ## Sign in 
-
+### Response Valid
+```json
+{ 
+    "status": 200,
+    "message": "Register Success",
+}
+```
+### Response Invalid
+```json
+{ 
+    "status": 500,
+    "message": "Can't register user",
+}
+```
 
 # Product
 ## Product list
+### Response Valid
+```json
+{ 
+    "status": 200,
+    "message": "Register Success",
+}
+```
+### Response Invalid
+```json
+{ 
+    "status": 500,
+    "message": "Can't register user",
+}
+```
 ## Product detail
+### Response Valid
+```json
+{ 
+    "status": 200,
+    "message": "Register Success",
+}
+```
+### Response Invalid
+```json
+{ 
+    "status": 500,
+    "message": "Can't register user",
+}
+```
 
 # Bucket
 ## Add Item to Bucket
+### Response Valid
+```json
+{ 
+    "status": 200,
+    "message": "Register Success",
+}
+```
+### Response Invalid
+```json
+{ 
+    "status": 500,
+    "message": "Can't register user",
+}
+```
 ## Delete Item to Bucket
+### Response Valid
+```json
+{ 
+    "status": 200,
+    "message": "Register Success",
+}
+```
+### Response Invalid
+```json
+{ 
+    "status": 500,
+    "message": "Can't register user",
+}
+```
 ## Checkout
+### Response Valid
+```json
+{ 
+    "status": 200,
+    "message": "Register Success",
+}
+```
+### Response Invalid
+```json
+{ 
+    "status": 500,
+    "message": "Can't register user",
+}
+```
 
 # Payment
 ## Payment
+### Response Valid
+```json
+{ 
+    "status": 200,
+    "message": "Register Success",
+}
+```
+### Response Invalid
+```json
+{ 
+    "status": 500,
+    "message": "Can't register user",
+}
+```
 ## Payment Channel
+### Response Valid
+```json
+{ 
+    "status": 200,
+    "message": "Register Success",
+}
+```
+### Response Invalid
+```json
+{ 
+    "status": 500,
+    "message": "Can't register user",
+}
+```
 ## Summary
+### Response Valid
+```json
+{ 
+    "status": 200,
+    "message": "Register Success",
+}
+```
+### Response Invalid
+```json
+{ 
+    "status": 500,
+    "message": "Can't register user",
+}
+```
