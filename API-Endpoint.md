@@ -33,12 +33,12 @@ Response
 ## Product list
 ## Product detail
 
-# Cart
-## Add Item to Cart
-## Delete Item to Cart
+# Bucket
+## Add Item to Bucket
+## Delete Item to Bucket
 ## Checkout
 
-# Purchase
+# Payment
 ## Payment
 ## Payment Channel
-## Receipt
+## Summary
