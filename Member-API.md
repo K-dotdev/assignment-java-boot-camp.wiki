@@ -1,6 +1,6 @@
 # Member
 ## Member Address
-* **POST** `/payment/shipping`
+* **POST** `/member/register`
 
 ### Request Body
 ```json
