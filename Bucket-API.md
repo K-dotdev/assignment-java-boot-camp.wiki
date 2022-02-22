@@ -4,6 +4,7 @@
 
 * **POST** `/bucket/add`
 
+### Request Body
 ```json
 {
    "productId":1
@@ -91,7 +92,7 @@
 
 ## Update Item in Bucket
 * **PUT** `/bucket/:bucketId`
-
+### Request Body
 ```json
 {
    "productId":2
@@ -114,7 +115,7 @@
 
 ## Delete Item from Bucket
 * **DELETE** `/bucket/delete`
-
+### Request Body
 ```json
 {
    "productId":1
