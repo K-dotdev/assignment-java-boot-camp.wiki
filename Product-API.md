@@ -26,7 +26,7 @@
             "lowPrice":199,
             "highPrice":299,
             "priceValidUntil":1645429884,
-            "province_id":2,
+            "provinceId":2,
             "reviewCount":2,
             "reviewRate":4.4,
             "viewCount":40000
@@ -39,7 +39,7 @@
             "lowPrice":109,
             "highPrice":199,
             "priceValidUntil":1645479884,
-            "province_id":1,
+            "provinceId":1,
             "reviewCount":100,
             "reviewRate":4.5,
             "viewCount":140000
@@ -110,7 +110,7 @@
       "lowPrice":109,
       "highPrice":199,
       "priceValidUntil":1645479884,
-      "province_id":1,
+      "provinceId":1,
       "reviewCount":100,
       "reviewRate":4.5,
       "viewCount":140000
