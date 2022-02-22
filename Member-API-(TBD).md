@@ -1,3 +1,9 @@
+THIS FILE IS NOT USE (TBD)
+----
+***
+
+***
+
 # Member
 ## Sign up
 
@@ -53,3 +59,8 @@
     "message": "Can't register user",
 }
 ```
+***
+
+***
+
+***
